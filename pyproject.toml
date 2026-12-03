@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prexvo-statutory-datasets"
+version = "1.0.0"
+description = "Prexvo deterministic 2026 statutory schedules, benchmarks, and read-only MCP server."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+"prexvo-mcp" = "mcp_server:main"

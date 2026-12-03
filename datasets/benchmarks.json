@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0.0",
+  "property_id": "prexvo",
+  "brand_name": "Prexvo",
+  "canonical_base": "https://prexvo.com",
+  "benchmarks_url": "https://prexvo.com/benchmarks/",
+  "title": "2026 Federal Student Loan Repayment & PSLF Statistics Hub",
+  "description": "Download verified 2026 statutory benchmarks, primary citations, and JSON/CSV datasets published by Prexvo.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated_at": "2026-12-01",
+  "record_count": 26,
+  "citable_statistics": [
+    {
+      "id": "stat-rap-vs-ibr-65k",
+      "metric_label": "2026 RAP vs New IBR Monthly Payment ($65k AGI)",
+      "headline_stat": "In 2026, a borrower with $60,000 in federal Direct Loans and $65,000 AGI pays $325.00 per month under the enacted 2026 Repayment Assistance Plan (RAP 6% AGI tier, P.L. 119-21 Section 82001) compared to $342.17 under New IBR, while receiving a 100% unpaid interest subsidy and up to $50/mo matching principal credit.",
+      "verified_value": "$325.00/mo",
+      "statutory_authority": "P.L. 119-21 Section 82001, 34 CFR 685.209, HEA Section 493C",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-vs-ibr-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-pslf-tax-exclusion",
+      "metric_label": "PSLF Federal Forgiveness Income Tax Exclusion",
+      "headline_stat": "Under IRC Section 108(f)(1) and 34 CFR 685.219, 100% of federal Direct Loan principal and accrued interest forgiven after 120 qualifying public-service payments remains permanently exempt from federal income tax in 2026 and 2027.",
+      "verified_value": "100% exempt (120 payments)",
+      "statutory_authority": "IRC Section 108(f)(1), 34 CFR 685.219",
+      "canonical_calculator_url": "https://prexvo.com/tools/pslf-qualifying-payment-simulator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-idr-insolvency-cliff",
+      "metric_label": "2026 Non-PSLF IDR Forgiveness Tax Cliff",
+      "headline_stat": "Starting January 1, 2026, non-PSLF 20-year and 25-year IDR forgiveness is taxable as ordinary federal income under IRC Section 108(f)(5) unless the borrower demonstrates balance-sheet insolvency on IRS Form 982 under IRC Section 108(a)(1)(B).",
+      "verified_value": "Taxable unless Form 982 insolvent",
+      "statutory_authority": "IRC Section 108(f)(5), IRC Section 108(a)(1)(B), IRS Form 982",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-forgiveness-tax-bomb-insolvency-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-student-loan-repayment-calculator",
+      "metric_label": "Federal Student Loan Repayment Plan Calculator",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid interest waived and up to $50/mo principal match over 360 months",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Title IV (20 U.S.C. 1070 et seq.); 34 CFR Part 685; P.L. 119-21 Section 82001",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-repayment-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-rap-vs-ibr-calculator",
+      "metric_label": "RAP vs IBR Student Loan Plan Comparison Engine",
+      "headline_stat": "At $65,000 AGI under P.L. 119-21 Section 82001 (6% tier), 2026 RAP sets payments at $325.00/month (360-month forgiveness, 100% unpaid interest subsidy, $50/mo principal match) vs $342.17 under New IBR",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Title IV (20 U.S.C. 1070 et seq.); 34 CFR Part 685; One Big Beautiful Bill Act (P.L. 119-21 Section 82001)",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-vs-ibr-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-tiered-standard-calculator",
+      "metric_label": "Tiered Standard Repayment Plan Amortization Model",
+      "headline_stat": "$65,000 Direct Consolidation loan at 6.5% over 360 months under 34 CFR 685.208 = $410.84/month (vs $738.06/month on 10-year standard)",
+      "verified_value": "$410.84",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.208",
+      "canonical_calculator_url": "https://prexvo.com/tools/tiered-standard-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-paye-sunset-calculator",
+      "metric_label": "PAYE Sunset & Plan Transition Analysis Engine",
+      "headline_stat": "20-year grandfathered PAYE graduate forgiveness horizon * 12 months = 240 qualifying payments (vs 300 on legacy IBR and 360 on P.L. 119-21 RAP)",
+      "verified_value": "240 qualifying payments",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209; 42 U.S.C. 9902(2); 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/paye-sunset-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-icr-repayment-calculator",
+      "metric_label": "Income-Contingent Repayment (ICR) Formula Tool",
+      "headline_stat": "10 years of public-sector service under 34 CFR 685.209(b) ICR * 12 months = 120 qualifying PSLF payments for consolidated Parent PLUS borrowers",
+      "verified_value": "120 qualifying payments",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209(b); 42 U.S.C. 9902(2); 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/icr-repayment-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-pslf-qualifying-payment-simulator",
+      "metric_label": "PSLF Qualifying Payment & Forgiveness Simulator",
+      "headline_stat": "36 remaining P.L. 119-21 Section 82001 RAP payments at $340.00/mo ($12,240 outflow) ahead of $62,760 tax-free PSLF discharge under 34 CFR 685.219",
+      "verified_value": "$12,240",
+      "statutory_authority": "34 CFR 685.219 Public Service Loan Forgiveness Rules; 26 U.S.C. Section 108(f)(1)",
+      "canonical_calculator_url": "https://prexvo.com/tools/pslf-qualifying-payment-simulator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-discretionary-income-calculator-for-student-loans",
+      "metric_label": "Discretionary Income For Student Loans Calculator",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid monthly interest waived and up to $50/mo principal match over 360 months",
+      "verified_value": "$325",
+      "statutory_authority": "Title IV Higher Education Act (34 CFR Part 685)",
+      "canonical_calculator_url": "https://prexvo.com/tools/discretionary-income-calculator-for-student-loans/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-grad-plus-borrowing-cap-calculator",
+      "metric_label": "Grad PLUS Sunset & Borrowing Cap Calculator",
+      "headline_stat": "Statutory Direct Unsubsidized graduate annual cap = $20,500/year ($138,500 aggregate limit) under HEA Section 455 and 34 CFR 685.203",
+      "verified_value": "$20,500",
+      "statutory_authority": "Higher Education Act Section 455(a) (20 U.S.C. 1087e); 34 CFR 685.203",
+      "canonical_calculator_url": "https://prexvo.com/tools/grad-plus-borrowing-cap-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-health-professions-student-loan-hpsl-nhsc-forgiveness-calculator",
+      "metric_label": "Health Professions Student Loan HPSL Calculator",
+      "headline_stat": "Primary care clinician at a Tier 1 HPSA site with $165,000.00 in qualifying health professions debt: $75,000.00 initial 2-year tax-free NHSC award (IRC Section 108(f)(4)) plus 2 continuation years at $20,000.00/yr leaves $50,000.00 residual principal; with 5.0% statutory HPSL interest, remaining net payoff obligation is $52,500.00.",
+      "verified_value": "$52,500",
+      "statutory_authority": "Public Health Service Act Section 338B (42 U.S.C. 254l-1 NHSC LRP) & Title VII Section 723 (42 U.S.C. 292s HPSL)",
+      "canonical_calculator_url": "https://prexvo.com/tools/health-professions-student-loan-hpsl-nhsc-forgiveness-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-ibr-hardship-cap-calculator",
+      "metric_label": "IBR 10-Year Standard Payment Cap Calculator",
+      "headline_stat": "$65,000 balance at 6.5% over 120 months under HEA Section 493C locks a permanent $738.06/month 10-year Standard payment ceiling",
+      "verified_value": "$738.06",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209; 42 U.S.C. 9902(2); 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/ibr-hardship-cap-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-married-filing-separately-student-loan-calculator",
+      "metric_label": "Married Filing Separately IDR Student Loan Calculator",
+      "headline_stat": "$80,000 excluded spousal AGI under Married Filing Separately * 10% IDR assessment rate = $8,000/year student loan payment reduction",
+      "verified_value": "$8,000",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209; 26 U.S.C. Section 1; 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/married-filing-separately-student-loan-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-parent-plus-double-consolidation",
+      "metric_label": "Parent PLUS Double Consolidation Repayment Calculator",
+      "headline_stat": "$1,200.67 single-consolidated ICR payment vs $586.67/month under P.L. 119-21 Section 82001 8% RAP tier ($614.00/month savings)",
+      "verified_value": "$586.67",
+      "statutory_authority": "34 CFR 685.220; 34 CFR Part 685 statutory consolidation provisions; P.L. 119-21 Section 82001",
+      "canonical_calculator_url": "https://prexvo.com/tools/parent-plus-double-consolidation/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-rap-payment-calculator",
+      "metric_label": "2026 Repayment Assistance Plan (RAP) Calculator",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid interest subsidy and up to $50/mo principal match over 360 months",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Title IV (20 U.S.C. 1070 et seq.); 34 CFR Part 685; One Big Beautiful Bill Act (P.L. 119-21 Section 82001)",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-payment-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-save-plan-litigation-transition",
+      "metric_label": "SAVE Plan to RAP Repayment Transition Calculator",
+      "headline_stat": "Under P.L. 119-21 Section 82001, transitioning from administrative SAVE forbearance into 2026 RAP at $65,000 AGI sets payments at $325.00/month with 100% unpaid interest subsidy and up to $50/mo principal match",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR Part 685; P.L. 119-21 Section 82001",
+      "canonical_calculator_url": "https://prexvo.com/tools/save-plan-litigation-transition/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-student-loan-forgiveness",
+      "metric_label": "Student Loan Repayment Income-Driven Calculator",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid monthly interest waived and up to $50/mo principal match over 360 months",
+      "verified_value": "$325",
+      "statutory_authority": "Title IV Higher Education Act (34 CFR Part 685)",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-forgiveness/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-student-loan-forgiveness-tax-bomb-insolvency-calculator",
+      "metric_label": "Student Loan Forgiveness Tax Bomb Calculator (2026)",
+      "headline_stat": "Under 26 U.S.C. Section 108(f)(5) post-2025 expiration and Form 982 insolvency rules, $112,000 liabilities against $64,000 assets shields $48,000 of an $85,000 forgiven IDR balance, leaving $37,000 taxable at 29% combined federal and state rate for a $10,730.00 net tax liability.",
+      "verified_value": "$10,730",
+      "statutory_authority": "26 U.S.C. Section 108(f)(5); 34 CFR 685.209",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-forgiveness-tax-bomb-insolvency-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-student-loan-refinance-break-even-calculator",
+      "metric_label": "Student Loan Refinance Break-Even Calculator",
+      "headline_stat": "$30,260 10-year 7.2% federal interest minus $21,120 5.2% private refinance interest = $9,140 gross interest savings; refinancing federal student loans permanently waives federal protections including IDR subsidies and PSLF",
+      "verified_value": "$9,140",
+      "statutory_authority": "Truth in Lending Act (TILA) Regulation Z (12 CFR Part 1026); Title IV Federal Benefit Forfeiture Rules",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-refinance-break-even-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-hhs-poverty-2026-1person",
+      "metric_label": "Hhs Poverty 2026 1Person",
+      "headline_stat": "Hhs Poverty 2026 1Person is verified at $15,960 for 2026 under 91 FR 1797 (2026 HHS Poverty Guidelines, 48 Contiguous States and D.C.).",
+      "verified_value": "$15,960",
+      "statutory_authority": "91 FR 1797 (2026 HHS Poverty Guidelines, 48 Contiguous States and D.C.)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-hhs-poverty-2026-per-additional",
+      "metric_label": "Hhs Poverty 2026 Per Additional",
+      "headline_stat": "Hhs Poverty 2026 Per Additional is verified at $5,680 for 2026 under 91 FR 1797 (2026 HHS Poverty Guidelines, Per Additional Person).",
+      "verified_value": "$5,680",
+      "statutory_authority": "91 FR 1797 (2026 HHS Poverty Guidelines, Per Additional Person)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-pslf-qualifying-payments",
+      "metric_label": "Pslf Qualifying Payments",
+      "headline_stat": "Pslf Qualifying Payments is verified at 120 months for 2026 under 34 CFR 685.219 (Public Service Loan Forgiveness).",
+      "verified_value": "120 months",
+      "statutory_authority": "34 CFR 685.219 (Public Service Loan Forgiveness)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-rap-forgiveness-months",
+      "metric_label": "Rap Forgiveness Months",
+      "headline_stat": "Rap Forgiveness Months is verified at 360 months for 2026 under P.L. 119-21 Section 82001 (Repayment Assistance Plan).",
+      "verified_value": "360 months",
+      "statutory_authority": "P.L. 119-21 Section 82001 (Repayment Assistance Plan)",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-payment-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-rap-principal-match-monthly-cap",
+      "metric_label": "Rap Principal Match Monthly Cap",
+      "headline_stat": "Rap Principal Match Monthly Cap is verified at $50 for 2026 under P.L. 119-21 Section 82001 (RAP Principal Match).",
+      "verified_value": "$50",
+      "statutory_authority": "P.L. 119-21 Section 82001 (RAP Principal Match)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-rap-unpaid-interest-subsidy-pct",
+      "metric_label": "Rap Unpaid Interest Subsidy Pct",
+      "headline_stat": "Rap Unpaid Interest Subsidy Pct is verified at 100% for 2026 under P.L. 119-21 Section 82001 (RAP Unpaid Interest Subsidy).",
+      "verified_value": "100%",
+      "statutory_authority": "P.L. 119-21 Section 82001 (RAP Unpaid Interest Subsidy)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "updated_year": 2026
+    }
+  ],
+  "rows": [
+    {
+      "id": "stat-rap-vs-ibr-65k",
+      "metric_label": "2026 RAP vs New IBR Monthly Payment ($65k AGI)",
+      "verified_value": "$325.00/mo",
+      "statutory_authority": "P.L. 119-21 Section 82001, 34 CFR 685.209, HEA Section 493C",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-vs-ibr-calculator/",
+      "headline_stat": "In 2026, a borrower with $60,000 in federal Direct Loans and $65,000 AGI pays $325.00 per month under the enacted 2026 Repayment Assistance Plan (RAP 6% AGI tier, P.L. 119-21 Section 82001) compared to $342.17 under New IBR, while receiving a 100% unpaid interest subsidy and up to $50/mo matching principal credit."
+    },
+    {
+      "id": "stat-pslf-tax-exclusion",
+      "metric_label": "PSLF Federal Forgiveness Income Tax Exclusion",
+      "verified_value": "100% exempt (120 payments)",
+      "statutory_authority": "IRC Section 108(f)(1), 34 CFR 685.219",
+      "canonical_calculator_url": "https://prexvo.com/tools/pslf-qualifying-payment-simulator/",
+      "headline_stat": "Under IRC Section 108(f)(1) and 34 CFR 685.219, 100% of federal Direct Loan principal and accrued interest forgiven after 120 qualifying public-service payments remains permanently exempt from federal income tax in 2026 and 2027."
+    },
+    {
+      "id": "stat-idr-insolvency-cliff",
+      "metric_label": "2026 Non-PSLF IDR Forgiveness Tax Cliff",
+      "verified_value": "Taxable unless Form 982 insolvent",
+      "statutory_authority": "IRC Section 108(f)(5), IRC Section 108(a)(1)(B), IRS Form 982",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-forgiveness-tax-bomb-insolvency-calculator/",
+      "headline_stat": "Starting January 1, 2026, non-PSLF 20-year and 25-year IDR forgiveness is taxable as ordinary federal income under IRC Section 108(f)(5) unless the borrower demonstrates balance-sheet insolvency on IRS Form 982 under IRC Section 108(a)(1)(B)."
+    },
+    {
+      "id": "tool-student-loan-repayment-calculator",
+      "metric_label": "Federal Student Loan Repayment Plan Calculator",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Title IV (20 U.S.C. 1070 et seq.); 34 CFR Part 685; P.L. 119-21 Section 82001",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-repayment-calculator/",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid interest waived and up to $50/mo principal match over 360 months"
+    },
+    {
+      "id": "tool-rap-vs-ibr-calculator",
+      "metric_label": "RAP vs IBR Student Loan Plan Comparison Engine",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Title IV (20 U.S.C. 1070 et seq.); 34 CFR Part 685; One Big Beautiful Bill Act (P.L. 119-21 Section 82001)",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-vs-ibr-calculator/",
+      "headline_stat": "At $65,000 AGI under P.L. 119-21 Section 82001 (6% tier), 2026 RAP sets payments at $325.00/month (360-month forgiveness, 100% unpaid interest subsidy, $50/mo principal match) vs $342.17 under New IBR"
+    },
+    {
+      "id": "tool-tiered-standard-calculator",
+      "metric_label": "Tiered Standard Repayment Plan Amortization Model",
+      "verified_value": "$410.84",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.208",
+      "canonical_calculator_url": "https://prexvo.com/tools/tiered-standard-calculator/",
+      "headline_stat": "$65,000 Direct Consolidation loan at 6.5% over 360 months under 34 CFR 685.208 = $410.84/month (vs $738.06/month on 10-year standard)"
+    },
+    {
+      "id": "tool-paye-sunset-calculator",
+      "metric_label": "PAYE Sunset & Plan Transition Analysis Engine",
+      "verified_value": "240 qualifying payments",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209; 42 U.S.C. 9902(2); 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/paye-sunset-calculator/",
+      "headline_stat": "20-year grandfathered PAYE graduate forgiveness horizon * 12 months = 240 qualifying payments (vs 300 on legacy IBR and 360 on P.L. 119-21 RAP)"
+    },
+    {
+      "id": "tool-icr-repayment-calculator",
+      "metric_label": "Income-Contingent Repayment (ICR) Formula Tool",
+      "verified_value": "120 qualifying payments",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209(b); 42 U.S.C. 9902(2); 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/icr-repayment-calculator/",
+      "headline_stat": "10 years of public-sector service under 34 CFR 685.209(b) ICR * 12 months = 120 qualifying PSLF payments for consolidated Parent PLUS borrowers"
+    },
+    {
+      "id": "tool-pslf-qualifying-payment-simulator",
+      "metric_label": "PSLF Qualifying Payment & Forgiveness Simulator",
+      "verified_value": "$12,240",
+      "statutory_authority": "34 CFR 685.219 Public Service Loan Forgiveness Rules; 26 U.S.C. Section 108(f)(1)",
+      "canonical_calculator_url": "https://prexvo.com/tools/pslf-qualifying-payment-simulator/",
+      "headline_stat": "36 remaining P.L. 119-21 Section 82001 RAP payments at $340.00/mo ($12,240 outflow) ahead of $62,760 tax-free PSLF discharge under 34 CFR 685.219"
+    },
+    {
+      "id": "tool-discretionary-income-calculator-for-student-loans",
+      "metric_label": "Discretionary Income For Student Loans Calculator",
+      "verified_value": "$325",
+      "statutory_authority": "Title IV Higher Education Act (34 CFR Part 685)",
+      "canonical_calculator_url": "https://prexvo.com/tools/discretionary-income-calculator-for-student-loans/",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid monthly interest waived and up to $50/mo principal match over 360 months"
+    },
+    {
+      "id": "tool-grad-plus-borrowing-cap-calculator",
+      "metric_label": "Grad PLUS Sunset & Borrowing Cap Calculator",
+      "verified_value": "$20,500",
+      "statutory_authority": "Higher Education Act Section 455(a) (20 U.S.C. 1087e); 34 CFR 685.203",
+      "canonical_calculator_url": "https://prexvo.com/tools/grad-plus-borrowing-cap-calculator/",
+      "headline_stat": "Statutory Direct Unsubsidized graduate annual cap = $20,500/year ($138,500 aggregate limit) under HEA Section 455 and 34 CFR 685.203"
+    },
+    {
+      "id": "tool-health-professions-student-loan-hpsl-nhsc-forgiveness-calculator",
+      "metric_label": "Health Professions Student Loan HPSL Calculator",
+      "verified_value": "$52,500",
+      "statutory_authority": "Public Health Service Act Section 338B (42 U.S.C. 254l-1 NHSC LRP) & Title VII Section 723 (42 U.S.C. 292s HPSL)",
+      "canonical_calculator_url": "https://prexvo.com/tools/health-professions-student-loan-hpsl-nhsc-forgiveness-calculator/",
+      "headline_stat": "Primary care clinician at a Tier 1 HPSA site with $165,000.00 in qualifying health professions debt: $75,000.00 initial 2-year tax-free NHSC award (IRC Section 108(f)(4)) plus 2 continuation years at $20,000.00/yr leaves $50,000.00 residual principal; with 5.0% statutory HPSL interest, remaining net payoff obligation is $52,500.00."
+    },
+    {
+      "id": "tool-ibr-hardship-cap-calculator",
+      "metric_label": "IBR 10-Year Standard Payment Cap Calculator",
+      "verified_value": "$738.06",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209; 42 U.S.C. 9902(2); 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/ibr-hardship-cap-calculator/",
+      "headline_stat": "$65,000 balance at 6.5% over 120 months under HEA Section 493C locks a permanent $738.06/month 10-year Standard payment ceiling"
+    },
+    {
+      "id": "tool-married-filing-separately-student-loan-calculator",
+      "metric_label": "Married Filing Separately IDR Student Loan Calculator",
+      "verified_value": "$8,000",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR 685.209; 26 U.S.C. Section 1; 91 FR 1797",
+      "canonical_calculator_url": "https://prexvo.com/tools/married-filing-separately-student-loan-calculator/",
+      "headline_stat": "$80,000 excluded spousal AGI under Married Filing Separately * 10% IDR assessment rate = $8,000/year student loan payment reduction"
+    },
+    {
+      "id": "tool-parent-plus-double-consolidation",
+      "metric_label": "Parent PLUS Double Consolidation Repayment Calculator",
+      "verified_value": "$586.67",
+      "statutory_authority": "34 CFR 685.220; 34 CFR Part 685 statutory consolidation provisions; P.L. 119-21 Section 82001",
+      "canonical_calculator_url": "https://prexvo.com/tools/parent-plus-double-consolidation/",
+      "headline_stat": "$1,200.67 single-consolidated ICR payment vs $586.67/month under P.L. 119-21 Section 82001 8% RAP tier ($614.00/month savings)"
+    },
+    {
+      "id": "tool-rap-payment-calculator",
+      "metric_label": "2026 Repayment Assistance Plan (RAP) Calculator",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Title IV (20 U.S.C. 1070 et seq.); 34 CFR Part 685; One Big Beautiful Bill Act (P.L. 119-21 Section 82001)",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-payment-calculator/",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid interest subsidy and up to $50/mo principal match over 360 months"
+    },
+    {
+      "id": "tool-save-plan-litigation-transition",
+      "metric_label": "SAVE Plan to RAP Repayment Transition Calculator",
+      "verified_value": "$325",
+      "statutory_authority": "Higher Education Act Section 455 (20 U.S.C. 1087e); 34 CFR Part 685; P.L. 119-21 Section 82001",
+      "canonical_calculator_url": "https://prexvo.com/tools/save-plan-litigation-transition/",
+      "headline_stat": "Under P.L. 119-21 Section 82001, transitioning from administrative SAVE forbearance into 2026 RAP at $65,000 AGI sets payments at $325.00/month with 100% unpaid interest subsidy and up to $50/mo principal match"
+    },
+    {
+      "id": "tool-student-loan-forgiveness",
+      "metric_label": "Student Loan Repayment Income-Driven Calculator",
+      "verified_value": "$325",
+      "statutory_authority": "Title IV Higher Education Act (34 CFR Part 685)",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-forgiveness/",
+      "headline_stat": "Under P.L. 119-21 Section 82001, a single borrower at $65,000 AGI (6% tier) and 0 dependents pays $325.00/month under 2026 RAP with 100% unpaid monthly interest waived and up to $50/mo principal match over 360 months"
+    },
+    {
+      "id": "tool-student-loan-forgiveness-tax-bomb-insolvency-calculator",
+      "metric_label": "Student Loan Forgiveness Tax Bomb Calculator (2026)",
+      "verified_value": "$10,730",
+      "statutory_authority": "26 U.S.C. Section 108(f)(5); 34 CFR 685.209",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-forgiveness-tax-bomb-insolvency-calculator/",
+      "headline_stat": "Under 26 U.S.C. Section 108(f)(5) post-2025 expiration and Form 982 insolvency rules, $112,000 liabilities against $64,000 assets shields $48,000 of an $85,000 forgiven IDR balance, leaving $37,000 taxable at 29% combined federal and state rate for a $10,730.00 net tax liability."
+    },
+    {
+      "id": "tool-student-loan-refinance-break-even-calculator",
+      "metric_label": "Student Loan Refinance Break-Even Calculator",
+      "verified_value": "$9,140",
+      "statutory_authority": "Truth in Lending Act (TILA) Regulation Z (12 CFR Part 1026); Title IV Federal Benefit Forfeiture Rules",
+      "canonical_calculator_url": "https://prexvo.com/tools/student-loan-refinance-break-even-calculator/",
+      "headline_stat": "$30,260 10-year 7.2% federal interest minus $21,120 5.2% private refinance interest = $9,140 gross interest savings; refinancing federal student loans permanently waives federal protections including IDR subsidies and PSLF"
+    },
+    {
+      "id": "tp-hhs-poverty-2026-1person",
+      "metric_label": "Hhs Poverty 2026 1Person",
+      "verified_value": "$15,960",
+      "statutory_authority": "91 FR 1797 (2026 HHS Poverty Guidelines, 48 Contiguous States and D.C.)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "headline_stat": "Hhs Poverty 2026 1Person is verified at $15,960 for 2026 under 91 FR 1797 (2026 HHS Poverty Guidelines, 48 Contiguous States and D.C.)."
+    },
+    {
+      "id": "tp-hhs-poverty-2026-per-additional",
+      "metric_label": "Hhs Poverty 2026 Per Additional",
+      "verified_value": "$5,680",
+      "statutory_authority": "91 FR 1797 (2026 HHS Poverty Guidelines, Per Additional Person)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "headline_stat": "Hhs Poverty 2026 Per Additional is verified at $5,680 for 2026 under 91 FR 1797 (2026 HHS Poverty Guidelines, Per Additional Person)."
+    },
+    {
+      "id": "tp-pslf-qualifying-payments",
+      "metric_label": "Pslf Qualifying Payments",
+      "verified_value": "120 months",
+      "statutory_authority": "34 CFR 685.219 (Public Service Loan Forgiveness)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "headline_stat": "Pslf Qualifying Payments is verified at 120 months for 2026 under 34 CFR 685.219 (Public Service Loan Forgiveness)."
+    },
+    {
+      "id": "tp-rap-forgiveness-months",
+      "metric_label": "Rap Forgiveness Months",
+      "verified_value": "360 months",
+      "statutory_authority": "P.L. 119-21 Section 82001 (Repayment Assistance Plan)",
+      "canonical_calculator_url": "https://prexvo.com/tools/rap-payment-calculator/",
+      "headline_stat": "Rap Forgiveness Months is verified at 360 months for 2026 under P.L. 119-21 Section 82001 (Repayment Assistance Plan)."
+    },
+    {
+      "id": "tp-rap-principal-match-monthly-cap",
+      "metric_label": "Rap Principal Match Monthly Cap",
+      "verified_value": "$50",
+      "statutory_authority": "P.L. 119-21 Section 82001 (RAP Principal Match)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "headline_stat": "Rap Principal Match Monthly Cap is verified at $50 for 2026 under P.L. 119-21 Section 82001 (RAP Principal Match)."
+    },
+    {
+      "id": "tp-rap-unpaid-interest-subsidy-pct",
+      "metric_label": "Rap Unpaid Interest Subsidy Pct",
+      "verified_value": "100%",
+      "statutory_authority": "P.L. 119-21 Section 82001 (RAP Unpaid Interest Subsidy)",
+      "canonical_calculator_url": "https://prexvo.com/benchmarks/",
+      "headline_stat": "Rap Unpaid Interest Subsidy Pct is verified at 100% for 2026 under P.L. 119-21 Section 82001 (RAP Unpaid Interest Subsidy)."
+    }
+  ]
+}
